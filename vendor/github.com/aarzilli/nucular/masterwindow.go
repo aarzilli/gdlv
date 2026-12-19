@@ -61,6 +61,14 @@ func NewMasterWindowSize(flags WindowFlags, title string, sz image.Point, update
 	return NewMasterWindowOptions(flags, NewWindowOptions{Title: title, Size: sz}, updatefn)
 }
 
+// checkWindowSize panics if size, passed to NewMasterWindowOptions or
+// NewMasterWindowSize, is not a valid window size.
+func checkWindowSize(size image.Point) {
+	if size.X <= 0 || size.Y <= 0 {
+		panic(fmt.Errorf("nucular: invalid master window size %dx%d, width and height must be greater than zero", size.X, size.Y))
+	}
+}
+
 type WindowWalkFn func(w *Window, title string, data interface{}, docked bool, splitSize int, rect rect.Rect)
 
 type masterWindowCommon struct {

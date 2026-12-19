@@ -1,7 +1,7 @@
 module github.com/aarzilli/gdlv
 
 require (
-	github.com/aarzilli/nucular v0.0.0-20261124151617-37de78906f86
+	github.com/aarzilli/nucular v0.0.0-20261219130814-8d69d61ceb5d
 	go.starlark.net v0.0.0-20200821142938-949cc6f4b097
 	golang.org/x/mobile v0.0.0-20231127183840-76ac6878050a
 )

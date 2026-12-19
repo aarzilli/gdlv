@@ -55,7 +55,7 @@ gioui.org/shader/gio
 ## explicit
 github.com/BurntSushi/xgb
 github.com/BurntSushi/xgb/xproto
-# github.com/aarzilli/nucular v0.0.0-20261124151617-37de78906f86
+# github.com/aarzilli/nucular v0.0.0-20261219130814-8d69d61ceb5d
 ## explicit; go 1.25.0
 github.com/aarzilli/nucular
 github.com/aarzilli/nucular/command

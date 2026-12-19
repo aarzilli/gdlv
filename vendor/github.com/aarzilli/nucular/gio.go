@@ -69,6 +69,8 @@ var hasX11Clipboard = false
 var clipboardMu sync.Mutex
 
 func NewMasterWindowOptions(flags WindowFlags, opt NewWindowOptions, updatefn UpdateFn) MasterWindow {
+	checkWindowSize(opt.Size)
+
 	ctx := &context{}
 	wnd := &masterWindow{}
 
@@ -248,12 +250,15 @@ func (mw *masterWindow) main() {
 
 			e.Frame(&mw.ops)
 
-		case app.ViewEvent:
-			mw.ve = e
+			// The icon is set after the first frame rather than on the
+			// ViewEvent, see the comment in setIcon (gio_linux.go).
 			if mw.delayedIcon != nil {
 				mw.setIcon(mw.delayedIcon)
 				mw.delayedIcon = nil
 			}
+
+		case app.ViewEvent:
+			mw.ve = e
 		}
 	}
 }
@@ -307,7 +312,11 @@ func (mw *masterWindow) processPointerEvent(e pointer.Event) {
 		mw.ctx.Input.Mouse.Pos.Y = int(e.Position.Y)
 		mw.ctx.Input.Mouse.Delta = mw.ctx.Input.Mouse.Pos.Sub(mw.ctx.Input.Mouse.Prev)
 
-		mw.ctx.Input.Mouse.ScrollDelta += -e.Scroll.Y / 10
+		if _, ok := mw.ve.(app.WaylandViewEvent); !ok {
+			mw.ctx.Input.Mouse.ScrollDelta += -e.Scroll.Y / 10
+		} else {
+			mw.ctx.Input.Mouse.ScrollDelta += -e.Scroll.Y / 75
+		}
 	}
 }
 

@@ -314,7 +314,7 @@ func (rtxt *RichText) Append(scroll bool) *Ctor {
 	return &rtxt.ctor
 }
 
-// Look searches from the next occurence of text inside rtxt, starting at
+// Look searches from the next occurrence of text inside rtxt, starting at
 // rtxt.Sel.S. Restarts the search from the start if nothing is found.
 func (rtxt *RichText) Look(text string, wraparound bool) bool {
 	insensitive := true

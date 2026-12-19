@@ -63,6 +63,8 @@ type masterWindow struct {
 
 // Creates new master window
 func NewMasterWindowOptions(flags WindowFlags, opts NewWindowOptions, updatefn UpdateFn) MasterWindow {
+	checkWindowSize(opts.Size)
+
 	ctx := &context{}
 	wnd := &masterWindow{}
 

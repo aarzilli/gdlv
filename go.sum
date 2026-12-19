@@ -27,6 +27,10 @@ github.com/aarzilli/nucular v0.0.0-20260922071552-58b808aa5772 h1:wUpmd+1KtaT41+
 github.com/aarzilli/nucular v0.0.0-20260922071552-58b808aa5772/go.mod h1:F2nhfn1CjYcUcl760I0F7+cF8kpgI0k59VuqOCluQ/M=
 github.com/aarzilli/nucular v0.0.0-20261124151617-37de78906f86 h1:jpXB+kuLmvGywntsLjUL97SCgj7uXoFENqokU7ByWYg=
 github.com/aarzilli/nucular v0.0.0-20261124151617-37de78906f86/go.mod h1:EPXEw8If1cpPOlZyo8NivHIMgAD2FBJvuKPbnfV0Puw=
+github.com/aarzilli/nucular v0.0.0-20261219125244-f0b8daacb8c9 h1:q/yQbNHMRY0qFe+3PvoTQ3jUAk8ENJaz86AOtBid46M=
+github.com/aarzilli/nucular v0.0.0-20261219125244-f0b8daacb8c9/go.mod h1:EPXEw8If1cpPOlZyo8NivHIMgAD2FBJvuKPbnfV0Puw=
+github.com/aarzilli/nucular v0.0.0-20261219130814-8d69d61ceb5d h1:KBAnWVMn/frCxIH4TgdMG+CSrTIn0k9ipMk/NSOIVY0=
+github.com/aarzilli/nucular v0.0.0-20261219130814-8d69d61ceb5d/go.mod h1:EPXEw8If1cpPOlZyo8NivHIMgAD2FBJvuKPbnfV0Puw=
 github.com/chzyer/logex v1.1.10/go.mod h1:+Ywpsq7O8HXn0nuIou7OrIPyXbp3wmkHB+jjWRnGsAI=
 github.com/chzyer/readline v0.0.0-20180603132655-2972be24d48e/go.mod h1:nSuG5e5PlCu98SY8svDHJxuZscDgtXS6KTTbou5AhLI=
 github.com/chzyer/test v0.0.0-20180213035817-a1ea475d72b1/go.mod h1:Q3SI9o4m/ZMnBNeIyt5eFwwo7qiLfzFZmjNmxjkiQlU=
